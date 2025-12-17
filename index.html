@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <title>Alison 按摩店｜預約</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", Arial, sans-serif;
+      background: #f7f7f7;
+      padding: 40px;
+    }
+    .container {
+      max-width: 420px;
+      margin: auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 5px;
+    }
+    p {
+      text-align: center;
+      color: #666;
+      margin-bottom: 25px;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, textarea, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+    textarea {
+      resize: vertical;
+    }
+    button {
+      margin-top: 25px;
+      background: #6ab29b;
+      color: white;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #5aa18b;
+    }
+    .note {
+      font-size: 12px;
+      color: #888;
+      margin-top: 15px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Alison 按摩店</h1>
+  <p>請填寫以下資料進行預約</p>
+
+  <form action="https://formspree.io/f/mrbnnpqe" method="POST">
+    <label>姓名</label>
+    <input type="text" name="姓名" required>
+
+    <label>Email</label>
+    <input type="email" name="Email" required>
+
+    <label>聯絡電話</label>
+    <input type="tel" name="電話">
+
+    <label>預約日期</label>
+    <input type="date" name="日期" required>
+
+    <label>預約時間</label>
+    <input type="time" name="時間" required>
+
+    <label>按摩項目 / 備註</label>
+    <textarea name="備註" rows="3"></textarea>
+
+    <button type="submit">送出預約</button>
+  </form>
+
+  <div class="note">
+    ※ 此為預約申請，需經人工確認才算成立
+  </div>
+</div>
+
+</body>
+</html>
